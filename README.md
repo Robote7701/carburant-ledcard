@@ -60,11 +60,16 @@ Avec plus de 3 carburants, les afficheurs passent automatiquement **sous le nom*
 ## 📦 Installation
 
 ### Avec HACS (recommandé)
-Cliquez sur le bouton **Ouvrir dans HACS** ci-dessus, ou :
-1. HACS → menu **⋮** → **Dépôts personnalisés**.
-2. URL : `https://github.com/robote7701/carburant-ledcard`, catégorie **Dashboard** (ou *Lovelace*).
-3. Cherchez **Carburant LED Card** → **Télécharger**.
-4. Rechargez la page (Ctrl+Maj+R). Dans l'app : *Paramètres → Réinitialiser le cache du frontend*.
+La carte fait partie de la liste par défaut de HACS :
+1. Ouvrez **HACS** et cherchez **Carburant LED Card** (ou cliquez sur le bouton **Ouvrir dans HACS** ci-dessus).
+2. **Télécharger**.
+3. Rechargez la page (Ctrl+Maj+R). Dans l'app : *Paramètres → Réinitialiser le cache du frontend*.
+
+<details>
+<summary>La carte n'apparaît pas dans la recherche ?</summary>
+
+Ajoutez-la en dépôt personnalisé : HACS → menu **⋮** → **Dépôts personnalisés**, URL `https://github.com/robote7701/carburant-ledcard`, catégorie **Dashboard** (ou *Lovelace*), puis téléchargez-la.
+</details>
 
 ### À la main
 1. Copiez `carburant-ledcard.js` dans `/config/www/`.
@@ -131,7 +136,7 @@ One sensor per station and fuel. The card discovers them automatically from thei
 Colours: 🟢 cheapest up-to-date price among the stations shown · 🟡 up to date · 🟠 older than `stale_days` · red `OUT` = shortage · grey `N/A` = fuel not sold. Tap a price to open its history. Labels follow the Home Assistant language (French or English).
 
 ### Install
-HACS → **⋮** → **Custom repositories** → `https://github.com/robote7701/carburant-ledcard`, category **Dashboard** → download **Carburant LED Card**, then reload the page. Manual: copy `carburant-ledcard.js` to `/config/www/` and add `/local/carburant-ledcard.js` as a *JavaScript module* resource.
+Search for **Carburant LED Card** in HACS → **Download**, then reload the page. Not showing up? Add it as a custom repository: HACS → **⋮** → **Custom repositories** → `https://github.com/robote7701/carburant-ledcard`, category **Dashboard**. Manual: copy `carburant-ledcard.js` to `/config/www/` and add `/local/carburant-ledcard.js` as a *JavaScript module* resource.
 
 ### Config
 ```yaml
